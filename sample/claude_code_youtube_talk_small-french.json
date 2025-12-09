@@ -1,0 +1,18 @@
+[
+  {
+    "speaker": "Dan Shipper",
+    "text": "Cat, Boris, merci beaucoup d'être là."
+  },
+  {
+    "speaker": "Dan Shipper",
+    "text": "Oui. Euh, pour ceux qui ne vous connaissent pas, vous êtes les créateurs de Claude Code. Merci infiniment, du fond du cœur. J'adore Claude Code."
+  },
+  {
+    "speaker": "Boris Power",
+    "text": "C'est fantastique d'entendre ça. C'est exactement ce qu'on adore entendre."
+  },
+  {
+    "speaker": "Dan Shipper",
+    "text": "D'accord, je pense que je voudrais commencer par la première fois que je l'ai utilisé. Il y a eu ce moment, je crois que c'était au moment de la sortie de Sonnet 3.7, où je l'ai utilisé et je me suis dit : 'Purée, c'est un tout nouveau paradigme. C'est une façon complètement inédite de penser le code.' Et la grande différence, c'est que vous êtes allés jusqu'au bout en éliminant l'éditeur de texte, et vous vous êtes dit : 'Tout ce que tu fais, c'est parler au terminal, et c'est tout.' Les paradigmes précédents de programmation IA, les précédents harnais, c'était plutôt : tu as un éditeur de texte et l'IA à côté, c'est un peu comme une complétion par tabulation. Alors, décrivez-moi ce processus de décision, ce processus d'architecture de ce nouveau paradigme. Comment y avez-vous réfléchi ?"
+  }
+]

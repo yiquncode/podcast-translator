@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+google-genai
+python-dotenv
+pydub
+openai
+youtube-transcript-api

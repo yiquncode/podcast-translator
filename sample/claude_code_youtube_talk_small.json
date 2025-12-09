@@ -1,0 +1,22 @@
+[
+    {
+        "speaker": "Dan Shipper",
+        "text": "Cat, Boris, thank you so much for being here."
+    },
+    {
+        "speaker": "Dan Shipper",
+        "text": "Yeah. Um, so for people who don't know you, you are the creators of Claude Code. Thank you very much from the bottom of my heart. I love Claude Code."
+    },
+    {
+        "speaker": "Boris Power",
+        "text": "That's amazing to hear. That's what we love to hear."
+    },
+    {
+        "speaker": "Dan Shipper",
+        "text": "Okay, I think the place I want to start is when I first used it. There was this moment, I think it was around when Sonnet 3.7 came out, where I used it and I was like, 'Holy sh*t, this is like a completely new paradigm. It's a completely new way of thinking about code.' And the big difference was you went all the way and just eliminated the text editor and you're just like, all you do is talk to the terminal and that's it. Previous paradigms of AI programming, previous harnesses, have been like you have a text editor and you have the AI on the side and it's kind of like a tab complete. So, take me through that decision process, that process of architecting this new paradigm. How did you think about that?"
+    },
+    {
+        "speaker": "Boris Power",
+        "text": "Yeah, I think the most important thing is it was not intentional at all. We sort of ended up with it. So at the time when I joined Anthropic, we were still on different teams. There was this predecessor to Claude Code. It was called Clyde. And it was this research project, you know, it took like a minute to start up. It was this kind of really heavy Python thing. It had to run a bunch of indexing and stuff. And when I joined, I wanted to ship my first PR and I hand-wrote it like a noob in a... I didn't know about any of these tools."
+    }
+]

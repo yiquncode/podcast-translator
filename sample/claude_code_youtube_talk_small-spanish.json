@@ -1,0 +1,18 @@
+[
+  {
+    "speaker": "Dan Shipper",
+    "text": "Cat, Boris, muchas gracias por estar aquí."
+  },
+  {
+    "speaker": "Dan Shipper",
+    "text": "Sí. Eh, para la gente que no os conoce, sois los creadores de Claude Code. Muchísimas gracias de todo corazón. Me encanta Claude Code."
+  },
+  {
+    "speaker": "Boris Power",
+    "text": "Eso es increíble de escuchar. Eso es lo que nos encanta oír."
+  },
+  {
+    "speaker": "Dan Shipper",
+    "text": "Bueno, creo que el punto por donde quiero empezar es cuando lo usé por primera vez. Hubo un momento, creo que fue cuando salió Sonnet 3.7, en el que lo utilicé y pensé: 'Joder, esto es un paradigma completamente nuevo. Es una forma totalmente nueva de pensar sobre el código'. Y la gran diferencia fue que fuisteis a por todas y simplemente eliminasteis el editor de texto, y es como, todo lo que haces es hablar con el terminal y ya está. Los paradigmas anteriores de programación con IA, los sistemas anteriores, eran como si tuvieras un editor de texto y la IA al lado, y era una especie de autocompletado. Así que, llévame a través de ese proceso de decisión, ese proceso de diseñar este nuevo paradigma. ¿Cómo lo pensasteis?"
+  }
+]
